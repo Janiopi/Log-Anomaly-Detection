@@ -1,0 +1,15 @@
+# Procesamiento y ML
+pandas>=2.1.0
+numpy>=1.26.0
+scikit-learn>=1.3.0
+
+# Deep Learning (Instalar primero suele ayudar)
+torch>=2.1.0
+transformers>=4.35.0
+
+# Parsing y Otros
+logparser3
+matplotlib
+seaborn
+tqdm
+jupyter
