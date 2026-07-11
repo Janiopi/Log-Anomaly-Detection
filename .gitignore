@@ -1,3 +1,35 @@
+# Entorno virtual
+venv/
 
-venv
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
 
+# Datos crudos (descargables de Zenodo/LogHub)
+data/raw/
+
+# Artefactos intermedios de parsing (regenerables con scripts/01_parse_*.py)
+data/parsed/BGL/
+data/parsed/HDFS/
+
+# Secuencias train/test completas (regenerables con scripts/02_* y 03_*)
+data/sequences/HDFS_sequences.json
+data/sequences/HDFS_train.json
+data/sequences/HDFS_test.json
+data/sequences/BGL_sequences.json
+data/sequences/BGL_train.json
+data/sequences/BGL_test.json
+
+# Modelos de DeepLog/LogBERT (se almacenan en Colab/Google Drive)
+models/**/*.pt
+
+# Sistema
+.DS_Store
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
