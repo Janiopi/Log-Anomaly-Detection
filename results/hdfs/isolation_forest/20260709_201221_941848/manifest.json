@@ -1,0 +1,32 @@
+[
+  {
+    "path": "results/hdfs/isolation_forest/20260709_201221_941848/config.json",
+    "size_bytes": 442,
+    "sha256": "c1acf031e7def11a49cdbfd3431aa209591e10ebcf02c6fb048ee14f78cf935e"
+  },
+  {
+    "path": "results/hdfs/isolation_forest/20260709_201221_941848/metrics.json",
+    "size_bytes": 950,
+    "sha256": "6494008086f7aba92ab1e829f1f88ee54600d5cbd42f207ce52ccb2a50b6a031"
+  },
+  {
+    "path": "results/hdfs/isolation_forest/20260709_201221_941848/timings.json",
+    "size_bytes": 150,
+    "sha256": "ae84a1f67cea99cf50b0db40b6b05305633e2186c1731e8e811fa48c8b8793d7"
+  },
+  {
+    "path": "results/hdfs/isolation_forest/20260709_201221_941848/predictions.csv",
+    "size_bytes": 4389562,
+    "sha256": "183297c1afe5ac74453fa19ee9aba37ab112f750285ce1df85c1f8edef3fb4ca"
+  },
+  {
+    "path": "results/hdfs/isolation_forest/20260709_201221_941848/classification_report.txt",
+    "size_bytes": 326,
+    "sha256": "f5917b6d554cb484eeee980c3057a6b821fbea58576db597c89650b68730ad44"
+  },
+  {
+    "path": "models/hdfs/isolation_forest/20260709_201221_941848/model.pkl",
+    "size_bytes": 418115,
+    "sha256": "eaec2033a04b3e6938d6a8b66edc6577b734db53ec29ec75f235d6bcb7bac96e"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "results/bgl/isolation_forest/20260709_201353_367731/config.json",
+    "size_bytes": 438,
+    "sha256": "110dce8618558adfeb4136824ada18a8ab2b67c32d433cd52157254431179689"
+  },
+  {
+    "path": "results/bgl/isolation_forest/20260709_201353_367731/metrics.json",
+    "size_bytes": 942,
+    "sha256": "a65d6522645d4c9b58d43f4b7d5e4bbf056a39665a65a5818d4c7ba91b4ff989"
+  },
+  {
+    "path": "results/bgl/isolation_forest/20260709_201353_367731/timings.json",
+    "size_bytes": 151,
+    "sha256": "1dce15be2fe5602882305e88b53896df9089948fd28257eb8ef238b934929238"
+  },
+  {
+    "path": "results/bgl/isolation_forest/20260709_201353_367731/predictions.csv",
+    "size_bytes": 447818,
+    "sha256": "eb99587c4d323bf2fff06fb23ed335eae37c980814d87e8720b4a078b84d9786"
+  },
+  {
+    "path": "results/bgl/isolation_forest/20260709_201353_367731/classification_report.txt",
+    "size_bytes": 326,
+    "sha256": "0ecc1b791836fb911cd51eeae922ec8816d4011af2d605226dc04a0d3114a766"
+  },
+  {
+    "path": "models/bgl/isolation_forest/20260709_201353_367731/model.pkl",
+    "size_bytes": 559780,
+    "sha256": "ba432d0d48b6602736fd89a3db6c85f913bbf2e1b0057e7b4636c6cfac497485"
+  }
+]

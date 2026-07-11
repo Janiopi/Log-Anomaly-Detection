@@ -1,0 +1,8 @@
+{
+  "dataset": "HDFS",
+  "selection_strategy": "first_records_per_class",
+  "normal_limit": 1000,
+  "anomaly_limit": 1000,
+  "seed": null,
+  "sha256": "bf2cab4a62899dc1200cec8920047de1c16a7ed0d3cb74bf3cd6b0d5ac895c01"
+}

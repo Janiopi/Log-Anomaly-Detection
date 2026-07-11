@@ -1,0 +1,47 @@
+{
+  "model": "IsolationForest",
+  "dataset": "BGL",
+  "run_id": "20260709_201340_688326",
+  "precision": 0.2533433791674515,
+  "recall": 0.27881426202321724,
+  "f1": 0.26546925885719924,
+  "accuracy": 0.43978624115610415,
+  "confusion_matrix": [
+    [
+      4498,
+      3964
+    ],
+    [
+      3479,
+      1345
+    ]
+  ],
+  "tp": 1345,
+  "fp": 3964,
+  "tn": 4498,
+  "fn": 3479,
+  "real_anomalies": 4824,
+  "predicted_anomalies": 5309,
+  "roc_auc": 0.2900042375571915,
+  "pr_auc": 0.4229463702892413,
+  "train_samples": 33848,
+  "test_samples": 13286,
+  "train_time_seconds": 0.5770976543426514,
+  "inference_time_seconds": 0.05831766128540039,
+  "inference_latency_ms_per_seq": 0.004389406991223874,
+  "tfidf_shape_train": [
+    33848,
+    347
+  ],
+  "tfidf_shape_test": [
+    13286,
+    347
+  ],
+  "hyperparameters": {
+    "n_estimators": 100,
+    "contamination": 0.5,
+    "max_features": 1000,
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}

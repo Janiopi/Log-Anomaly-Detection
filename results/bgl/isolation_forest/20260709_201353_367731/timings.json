@@ -1,0 +1,5 @@
+{
+  "train_time_seconds": 0.5845396518707275,
+  "inference_time_seconds": 0.05530118942260742,
+  "inference_latency_ms_per_seq": 0.004162365604591858
+}

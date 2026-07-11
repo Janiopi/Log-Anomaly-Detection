@@ -1,0 +1,10 @@
+{
+  "dataset": "BGL",
+  "selection_strategy": "deterministic_random_subset",
+  "normal_limit": 1000,
+  "anomaly_limit": 1000,
+  "seed": 42,
+  "normal_seed": 43,
+  "anomaly_seed": 44,
+  "sha256": "0d10987b6f7d3ad024bfccf6b515351d1c891ec604e1cd3f49a740a0142d92a5"
+}
